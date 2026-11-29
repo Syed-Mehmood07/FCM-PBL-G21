@@ -1,0 +1,9 @@
+Exists before write: false
+WriteFile: true
+AppendFile: true
+Exists after write: true
+ReadFile:
+Hello
+World
+ReadFile on missing file: ""
+Exists missing.txt: false
