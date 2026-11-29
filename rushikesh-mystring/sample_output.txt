@@ -1,0 +1,10 @@
+a = Hello, length = 5
+a + b = Hello World, length = 11
+copy d = Hello World
+c == d: true
+a == b: false
+a.compare(b) > 0: true
+after a.append(a): HelloHello
+assigned e = Hello World
+substring(0, 4) of c: Hello
+empty string length: 0
